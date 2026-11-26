@@ -5,7 +5,7 @@ import { solarDirections } from '../environment/solarGeometry'
 import { breezeForce, stepBreeze, type BreezeMotion, type BreezePointer } from './readingBreezePhysics'
 import { botanicalProfiles, breezeModules, type BreezeForm } from './readingBreezeLayout'
 import { breezeResponse, panelContactMatrix, panelFaceMatrix, panelPose, svgMatrix } from './readingBreezeProjection'
-import caneTexture from '../assets/reading-breeze/fine-lattice-v2.png'
+import caneTexture from '../assets/reading-breeze/fine-lattice-v2.webp'
 
 const materials = {
   cane: { fibre: '#d1bea0', edge: '#bfa98a', shade: '#9e8c70', light: '#e6d8bd' },

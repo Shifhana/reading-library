@@ -1,5 +1,5 @@
-import cleanPlate from '../assets/reading-garden-clean-plate-v23.png'
-import shelfObject from '../assets/shelf-reference-object-v1.png'
+import cleanPlate from '../assets/reading-garden-clean-plate-v23.webp'
+import shelfObject from '../assets/shelf-reference-object-v1.webp'
 import { compactShelfLayout, shelfAngleTransform } from './compactShelfLayout'
 import type { TimeName } from '../environment/atmosphere'
 import { project, receiver, solarDirections } from '../environment/solarGeometry'

@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react'
 import type { TimeName } from './atmosphere'
-import foliage from '../assets/foliage-shadow-v2.png'
+import foliage from '../assets/foliage-shadow-v2.webp'
 import { foliageLayers, floorProjection, sunProjection } from './sunProjection'
 
 function ShadowLayer({ layer, time, surface }: { layer: typeof foliageLayers[number]; time: TimeName; surface: 'wall' | 'floor' }) {

@@ -3,7 +3,7 @@ import type { TimeName } from './atmosphere'
 import type { useEnvironment } from './useEnvironment'
 import './environment.css'
 import { SpatialSunlight } from './SpatialSunlight'
-import rightExterior from '../assets/reading-garden-soft-right-trees-v2.png'
+import rightExterior from '../assets/reading-garden-soft-right-trees-v2.webp'
 type Environment = ReturnType<typeof useEnvironment>
 
 export function EnvironmentLayers({ environment: { atmosphere: a }, image }: { environment: Environment; image: string }) {

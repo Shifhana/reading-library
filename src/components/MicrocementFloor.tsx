@@ -1,4 +1,4 @@
-import floorPlate from '../assets/reading-garden-microcement-v24.png'
+import floorPlate from '../assets/reading-garden-microcement-v24.webp'
 
 // Each inlay reuses the stone plate at the same coordinates, retaining its
 // grain and shading. Only the stone colour changes under the room lighting.

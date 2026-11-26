@@ -1,7 +1,7 @@
 import { WindChime } from './WindChime'
 import { botanicalProfiles } from './readingBreezeLayout'
 import { useEnvironment } from '../environment/useEnvironment'
-import caneTexture from '../assets/reading-breeze/fine-lattice-v2.png'
+import caneTexture from '../assets/reading-breeze/fine-lattice-v2.webp'
 import './MobileReadingGarden.css'
 
 export function MobileReadingGarden() {

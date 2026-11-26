@@ -1,4 +1,4 @@
-import vines from '../assets/right-edge-vines-v2.png'
+import vines from '../assets/right-edge-vines-v2.webp'
 import type { atmosphereAt } from '../environment/atmosphere'
 import { solarDirections } from '../environment/solarGeometry'
 
